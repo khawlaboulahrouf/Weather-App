@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="day-theme">
+
+    <div class="toggle-theme">🌙</div>
+
+    <div class="card">
+
+        <div class="search">
+            <input type="text" placeholder="entrer city name" spellcheck="false">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <p class="error">City not found</p>
+
+        <div class="weather">
+            <img class="weather-icon" src="img/cloudy.png" alt="weather icon">
+            <h1 class="temp">0°C</h1>
+            <h2 class="city">City name</h2>
+            <p class="description">Weather description</p>
+
+            <div class="details">
+                <div class="col">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p class="humidity">0%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <p class="wind">0km/h</p>
+                        <p>Wind speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HOURLY FORECAST -->
+        <div class="hourly">
+            <h3>Hourly Forecast</h3>
+            <div class="hourly-list"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
